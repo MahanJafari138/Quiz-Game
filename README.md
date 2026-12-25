@@ -14,5 +14,3 @@ Why pure JavaScript? Because I wanted to understand how things work before using
 • Organize a project into separate HTML, CSS and JavaScript files
 
 It is a small project, but it has a clear start, a clear end and a complete flow in between. That is exactly what made it a good exercise: the game is simple, so the focus stays on writing clean logic.
-
-#JavaScript #WebDevelopment #HTML #CSS #Frontend #Iran #LearningToCode
