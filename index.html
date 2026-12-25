@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Firjar:wght@100..800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Quiz Game</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="S-quiz-container" id="sQuizContainer">
+        <span class="title-S"> شروع امتحان </span>
+        <p class="about-S">
+          این آزمون چندگزینه‌ای شامل [10] سؤال درباره‌ی تمدن و تاریخ ایران است.
+          هر سؤال چهار گزینه دارد و فقط یکی درست است. بعد از انتخاب هر گزینه،
+          جواب درست نشان داده می‌شود و در پایان امتیاز نهایی‌ات را می‌بینی.
+          می‌توانی هر چند بار که خواستی آزمون را دوباره شروع کنی.
+        </p>
+
+        <button class="button-S" id="btnS">شروع آزمون</button>
+      </div>
+
+      <div class="M-quiz-container" id="mQuizContainer">
+        <span class="title-question" id="placeQuestion"> </span>
+
+        <p class="total-num">
+          <span id="correctPlace">0</span> از <span id="questionNum">0</span> تا
+        </p>
+
+        <div class="option-container" id="placeOption"></div>
+      </div>
+
+      <div class="L-quiz-container" id="lQuizContainer">
+        <p class="resualt-text">از 10 تا <span id="resualtTotal"></span></p>
+
+        <p class="resualt-show" id="resualtShow"></p>
+
+        <button class="btn-restart" id="btnRestart">Restart</button>
+      </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
